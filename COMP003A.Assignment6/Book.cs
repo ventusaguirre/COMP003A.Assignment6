@@ -27,5 +27,10 @@ namespace COMP003A.Assignment6
         {
             Console.WriteLine($"Book title: {Title}\n Quantity: {Quantity}\nAvailable to check out: {Availability}\n");
         }
+
+        public void DisplayMenu1() 
+        {
+
+        }
     }
 }

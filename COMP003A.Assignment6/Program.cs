@@ -11,10 +11,12 @@
             Book book5 = new Book("The Silmarillion", 1, true);
 
             Console.WriteLine("***Hello, Welcome to the Library!***\n\nHow can I help you?\n1. View library\n2. Exit program");
-            Console.Write("\nEnter choice: ");
 
-            do
+            bool menu1 = true;
+
+            while (menu1 != false)
             {
+                Console.Write("\nEnter choice: ");
                 string userInput = Console.ReadLine();
 
                 switch (userInput)
@@ -22,6 +24,7 @@
                     case "1":
                         Console.WriteLine("");
                         book1.DisplayTitle(); book2.DisplayTitle(); book3.DisplayTitle(); book4.DisplayTitle(); book5.DisplayTitle();
+                        menu1 = false;
                         break;
 
                     case "2":
@@ -30,12 +33,39 @@
                         break;
 
                     default:
-                        Console.Write("Invalid input.\n\nEnter choice: ");
-                        break;
+                        Console.Write("\nInvalid input.\n");
+                        continue;
                 }
-            } while (true);
+            }
 
-            
+            Console.WriteLine("\nWhat would you like to do?\n1. View book information\n2. Exit");
+
+            bool menu2 = true;
+
+            while (menu2 != false)
+            {
+                Console.Write("\nEnter choice: ");
+                string userInput = Console.ReadLine();
+
+                switch (userInput)
+                {
+                    case "1":
+                        Console.WriteLine("\nWhich one? ");
+                        menu2 = false;
+                        break;
+
+                    case "2": Console.WriteLine("Goodbye!");
+                        Environment.Exit (0); 
+                        break;
+                    
+                    default:
+                        Console.Write("Invalid input.");
+                        continue;
+
+                }
+
+                string bookChoice = Console.ReadLine();
+            }
         }   
     }
 }
