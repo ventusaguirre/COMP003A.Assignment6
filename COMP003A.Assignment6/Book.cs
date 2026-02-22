@@ -18,6 +18,11 @@ namespace COMP003A.Assignment6
             Availability = availability;
         }
 
+        public void DisplayTitle()
+        {
+            Console.WriteLine($"{Title}");
+        }
+
         public void DisplayInfo()
         {
             Console.WriteLine($"Book title: {Title}\n Quantity: {Quantity}\nAvailable to check out: {Availability}\n");
