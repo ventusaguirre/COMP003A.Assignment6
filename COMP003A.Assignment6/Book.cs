@@ -5,12 +5,14 @@ using System.Text;
 
 namespace COMP003A.Assignment6
 {
+    //defines data and behavior of object (book)
     public class Book
     {
         public string Title;
         public int Pages;
         public bool Completed;
 
+        //constructor that initializes object (book) fields
         public Book(string title, int pages, bool completed)
         {
             Title = title;
@@ -18,14 +20,16 @@ namespace COMP003A.Assignment6
             Completed = completed;
         }
 
+        //displays title of selected book(s)
         public void DisplayTitle()
         {
             Console.Write($"{Title}");
         }
 
+        //displays relevant information of selected book(s)
         public void DisplayInfo()
         {
-            Console.WriteLine($"title: {Title}\nPages: {Pages}\nCompleted: {Completed}");
+            Console.WriteLine($"Title: {Title}, Pages: {Pages}, Completed: {Completed}\n");
         }
     }
 }

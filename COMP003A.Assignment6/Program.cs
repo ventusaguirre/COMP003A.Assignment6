@@ -4,19 +4,21 @@ namespace COMP003A.Assignment6
 {
     internal class Program
     {
+        /*tracks a list of books based on title, # of pages, and completion status;
+         also allows user to update completion status of each book */
         static void Main(string[] args)
         {
-            Book book1 = new Book("The Fellowship of the Ring", 423, true);
+            Book book1 = new Book("The Fellowship of the Ring", 423, false);
             Book book2 = new Book("The Two Towers", 352, false);
             Book book3 = new Book("The Return of the King", 416, false);
 
-            Console.WriteLine("***Hello, Welcome to your Library!***\n\nHow can I help you?\n1. View all\n2. Update\n3. Exit program");
+            Console.WriteLine("***Hello, Welcome to your Library!***\n\nHow can I help you?\n1. View all\n2. Update\n3. Exit program\n");
 
             bool menu1 = true;
 
             while (menu1 != false)
             {
-                Console.Write("\nEnter choice: ");
+                Console.Write("Enter choice: ");
                 string userInput = Console.ReadLine();
 
                 switch (userInput)
@@ -38,19 +40,19 @@ namespace COMP003A.Assignment6
                             case "1":
                                 book1.Completed = true;
                                 book1.DisplayTitle();
-                                Console.WriteLine(" has been updated.");
+                                Console.WriteLine(" has been updated.\n");
                                 break;
 
                             case "2":
                                 book2.Completed = true;
                                 book2.DisplayTitle();
-                                Console.WriteLine(" has been updated.");
+                                Console.WriteLine(" has been updated.\n");
                                 break;
 
                             case "3":
                                 book3.Completed = true;
                                 book3.DisplayTitle();
-                                Console.WriteLine(" has been updated");
+                                Console.WriteLine(" has been updated\n");
                                 break;
 
                             default: Console.WriteLine("Invalid input.\n");
