@@ -8,29 +8,24 @@ namespace COMP003A.Assignment6
     public class Book
     {
         public string Title;
-        public int Quantity;
-        public bool Availability;
+        public int Pages;
+        public bool Completed;
 
-        public Book(string title, int quantity, bool availability)
+        public Book(string title, int pages, bool completed)
         {
             Title = title;
-            Quantity = quantity;
-            Availability = availability;
+            Pages = pages;
+            Completed = completed;
         }
 
         public void DisplayTitle()
         {
-            Console.WriteLine($"{Title}");
+            Console.Write($"{Title}");
         }
 
         public void DisplayInfo()
         {
-            Console.WriteLine($"Book title: {Title}\n Quantity: {Quantity}\nAvailable to check out: {Availability}\n");
-        }
-
-        public void DisplayMenu1() 
-        {
-
+            Console.WriteLine($"title: {Title}\nPages: {Pages}\nCompleted: {Completed}");
         }
     }
 }
